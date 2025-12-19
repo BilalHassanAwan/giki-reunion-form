@@ -1,7 +1,7 @@
 // ============================================
 // CONFIGURATION - REPLACE WITH YOUR URL
 // ============================================
-var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyV2XqftpQhsqr4qgVAaxR6mtRtuX9P1cpAWqBoczDa5PY2GO4nOx4m6u2KC711ZDQy/exec";
+var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwK00_HaUzJH6du_mCv36GKvdLBIXd_zpsgE9N5Q7azoIw70jENCKm5tvm9awFMYjew/exec";
 
 // Base URL for verification page (change this to your hosted verify.html location)
 var VERIFY_PAGE_URL = window.location.href.replace('payment.html', 'verify.html');
